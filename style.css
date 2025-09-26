@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0
+}
+
+body{
+    overflow-x: hidden;
+}
+#string{
+    height: 200px;
+}
+
+#page1{
+    height: 100vh;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#page2{
+    height: 100vh;
+    background-color: lightcoral;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+ #page2 h1{
+    color: white;
+    font-size: 32px;
+    background-color: black;
+ }
+
+#page3{
+    height: 100vh;
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ #page3 h1{
+    color: white;
+    font-size: 420px;
+    transform: translateX(50%);
+ }
+
+.box{
+    background-color: red;
+    height: 250px;
+    width: 250px;
+}
+
